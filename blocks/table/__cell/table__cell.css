@@ -1,0 +1,19 @@
+.table__cell {
+  padding: 16px;
+  font-family: "GolosText", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 120%;
+  color: #313131;
+  border-bottom: 2px solid #d0d0d0;
+}
+
+@media (max-width: 1172px) {
+  .table__cell {
+    margin-left: 0;
+    padding: 0;
+    display: block;
+    text-align: left;
+    border: none;
+  }
+}

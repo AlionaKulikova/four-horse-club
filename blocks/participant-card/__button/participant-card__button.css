@@ -1,0 +1,17 @@
+.participant-card__button {
+  margin-top: 20px;
+  width: 113px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  font-family: "GolosText", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 120%;
+  color: #3057a2;
+  cursor: pointer;
+  border: 1px solid #3057a2;
+  border-radius: 62px;
+}

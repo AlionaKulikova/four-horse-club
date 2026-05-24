@@ -1,0 +1,7 @@
+.switch__ellipse {
+  width: 10px;
+  height: 10px;
+  background: #d9d9d9;
+  border-radius: 50%;
+  transition: 0.5s;
+}

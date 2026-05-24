@@ -1,0 +1,17 @@
+.picture__figure_layer-4 {
+  position: absolute;
+  left: 50%;
+  bottom: -26px;
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  transform: translateX(-50%);
+}
+
+@media screen and (max-width: 375px) {
+  .picture__figure_layer-4 {
+    transform: translate(-63%, 20%) scale(0.5, 0.5);
+  }
+}

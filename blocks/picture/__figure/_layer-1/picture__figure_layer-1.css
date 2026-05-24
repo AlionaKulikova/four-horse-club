@@ -1,0 +1,14 @@
+.picture__figure_layer-1 {
+  position: absolute;
+  width: fit-content;
+  height: fit-content;
+  right: 50%;
+  bottom: -51px;
+  transform: translateX(calc(100% + 230px));
+}
+
+@media screen and (max-width: 375px) {
+  .picture__figure_layer-1 {
+    transform: translate(115px, 25px) scale(0.4, 0.4);
+  }
+}

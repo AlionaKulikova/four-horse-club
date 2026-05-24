@@ -1,0 +1,24 @@
+.participants__title {
+  margin: 0;
+  padding: 0;
+  max-width: 806px;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  font-family: "Merriweather", sans-serif;
+  font-weight: 400;
+  font-size: 54px;
+  line-height: 120%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #313131;
+}
+
+@media (max-width: 1240px) {
+  .participants__title {
+    margin-left: 20px;
+    font-size: 36px;
+    line-height: 110%;
+    text-align: start;
+  }
+}

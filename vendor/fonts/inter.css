@@ -1,0 +1,56 @@
+@font-face {
+  font-family: "GolosText";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./GolosText-Regular.woff2") format("woff2"), url("./GolosText-Regular.woff") format("woff");
+}
+
+@font-face {
+  font-family: "GolosText";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./GolosText-Bold.woff2") format("woff2"), url("./GolosText-Bold.woff") format("woff");
+}
+
+@font-face {
+  font-family: "GolosText";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("./GolosText-SemiBold.woff2") format("woff2"), url("./GolosText-SemiBold.woff") format("woff");
+}
+
+@font-face {
+  font-family: "GolosText";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./GolosText-Medium.woff2") format("woff2"),
+    url("./GolosText-Medium.woff") format("woff");
+}
+
+@font-face {
+  font-family: "GolosText";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("./GolosText-Black.woff2") format("woff2"), url("./GolosText-Black.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Merriweather";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./Merriweather_36pt-Regular.woff2") format("woff2"), url("./Merriweather_36pt-Regular.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Merriweather";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./Merriweather_36pt-Bold.woff2") format("woff2"), url("./Merriweather_36pt-Bold.woff") format("woff");
+}

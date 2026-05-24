@@ -1,0 +1,14 @@
+.cards__carousel-btns {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .cards__carousel-btns {
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+}

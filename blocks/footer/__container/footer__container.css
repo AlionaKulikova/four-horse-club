@@ -1,0 +1,12 @@
+.footer__container {
+  position: relative;
+  margin: auto;
+  width: 100%;
+  max-width: 1222px;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}

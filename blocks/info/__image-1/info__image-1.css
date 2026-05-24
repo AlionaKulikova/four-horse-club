@@ -1,0 +1,15 @@
+.info__image-1 {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 394px;
+  max-height: 250px;
+}
+
+@media (max-width: 1172px) {
+  .info__image-1 {
+    width: 100%;
+    max-width: 335px;
+    max-height: 213px;
+  }
+}

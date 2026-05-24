@@ -1,0 +1,9 @@
+.button_color_dark {
+  background: #1f1f1f;
+  color: #ffffff;
+}
+
+.button_color_dark:hover {
+  background: #fbce51;
+  color: #1f1f1f;
+}

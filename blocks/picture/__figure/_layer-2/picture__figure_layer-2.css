@@ -1,0 +1,8 @@
+.picture__figure_layer-2 {
+  position: absolute;
+  width: fit-content;
+  height: fit-content;
+  right: 50%;
+  bottom: 18px;
+  transform: translateX(720px);
+}

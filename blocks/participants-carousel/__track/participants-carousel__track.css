@@ -1,0 +1,8 @@
+.participants-carousel__track {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  display: flex;
+  gap: 20px;
+  will-change: transform;
+}

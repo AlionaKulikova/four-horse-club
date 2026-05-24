@@ -1,0 +1,9 @@
+.info__text-1_visible {
+  display: inline;
+}
+
+@media (max-width: 1172px) {
+  .info__text-1_visible {
+    display: none;
+  }
+}

@@ -1,0 +1,11 @@
+.picture__figure_layer-7 {
+  left: 50%;
+  bottom: 84px;
+  transform: translateX(-8.5px);
+}
+
+@media screen and (max-width: 375px) {
+  .picture__figure_layer-7 {
+    transform: translate(-310px, 300px) scale(0.4, 0.4);
+  }
+}

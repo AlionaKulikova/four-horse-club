@@ -1,0 +1,41 @@
+.marquee__content {
+  display: flex;
+  width: fit-content;
+  animation: marquee 80s linear infinite;
+}
+
+.marquee__content span {
+  margin-top: 18px;
+  white-space: nowrap;
+}
+
+.marquee__content img {
+  width: 6px;
+  height: 6px;
+  margin: 27px 12px;
+  vertical-align: middle;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (min-width: 376px) and (max-width: 1366px) {
+  .marquee__content span {
+    margin-top: 22px;
+    white-space: nowrap;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .marquee__content span {
+    margin-top: 22px;
+    white-space: nowrap;
+  }
+}

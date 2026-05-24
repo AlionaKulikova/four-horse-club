@@ -1,0 +1,22 @@
+.carousel-btn {
+  border: none;
+  min-width: 44px;
+  max-width: 44px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #313131;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: 0.5s;
+}
+
+.carousel-btn:hover {
+  background: #fbce51;
+}
+
+.carousel-btn:disabled {
+  background: #d6d6d6;
+  cursor: auto;
+}

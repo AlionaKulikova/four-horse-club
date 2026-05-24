@@ -1,0 +1,98 @@
+@import url(../vendor/normalize.css);
+@import url(../vendor/fonts/inter.css);
+
+@import url(../blocks/body/body.css);
+@import url(../blocks/container/container.css);
+@import url(../blocks/link/link.css);
+
+@import url(../blocks/header/header.css);
+@import url(../blocks/header/__content/header__content.css);
+@import url(../blocks/header/__title/header__title.css);
+@import url(../blocks/header/__first-title/header__first-title.css);
+@import url(../blocks/header/__second-title/header__second-title.css);
+@import url(../blocks/header/__subtitle/header__subtitle.css);
+@import url(../blocks/header/__buttons//header__buttons.css);
+@import url(../blocks/header/__background/header__background.css);
+@import url(../blocks/header/__logo/header__logo.css);
+
+@import url(../blocks/picture/__figure/picture__figure.css);
+@import url(../blocks/picture/__figure-img/picture__figure-img.css);
+@import url(../blocks/picture/__figure/_layer-1/picture__figure_layer-1.css);
+@import url(../blocks/picture/__figure/_layer-2/picture__figure_layer-2.css);
+@import url(../blocks/picture/__figure/_layer-3/picture__figure_layer-3.css);
+@import url(../blocks/picture/__figure/_layer-4/picture__figure_layer-4.css);
+@import url(../blocks/picture/__figure/_layer-5/picture__figure_layer-5.css);
+@import url(../blocks/picture/__figure/_layer-6/picture__figure_layer-6.css);
+@import url(../blocks/picture/__figure/_layer-7/picture__figure_layer-7.css);
+@import url(../blocks/picture/__figure-img/picture__figure-img.css);
+
+@import url(../blocks/button/button.css);
+@import url(../blocks/button/_color/_dark/button_color_dark.css);
+@import url(../blocks/button/_color//_light/button_color_light.css);
+
+@import url(../blocks/marquee/marquee.css);
+@import url(../blocks/marquee/_lower/marquee_lower.css);
+@import url(../blocks/marquee/_top/marquee_top.css);
+@import url(../blocks/marquee/__content/marquee__content.css);
+
+@import url(../blocks/page/page.css);
+
+@import url(../blocks/info/info.css);
+@import url(../blocks/info/__image-1/info__image-1.css);
+@import url(../blocks/info/__image-2/info__image-2.css);
+@import url(../blocks/info/__content-1/info__content-1.css);
+@import url(../blocks/info/__content-2/info__content-2.css);
+@import url(../blocks/info/__text-1/info__text-1.css);
+@import url(../blocks/info/__text-2/info__text-2.css);
+@import url(../blocks/info/__text-1/_color/info__text-1_color_red.css);
+@import url(../blocks/info/__text-1/_visible/info__text-1_visible.css);
+@import url(../blocks/info/__text-1/_novisible/info__text-1_novisible.css);
+@import url(../blocks/info/__text-2/_color/info__text-2_color_red.css);
+@import url(../blocks/info/__event-details/info__event-details.css);
+
+@import url(../blocks/table/table.css);
+@import url(../blocks/table/__head/table__head.css);
+@import url(../blocks/table/__cell/table__cell.css);
+@import url(../blocks/table/__caption/table__caption.css);
+
+@import url(../blocks/stages/stages.css);
+@import url(../blocks/stages/__title/stages__title.css);
+@import url(../blocks/table/__strikethrough-text/table__strikethrough-text.css);
+@import url(../blocks/stages/__note/stages__note.css);
+@import url(../blocks/stages/__image/stages__image.css);
+
+@import url(../blocks/cards/cards.css);
+@import url(../blocks/cards/__container/cards__container.css);
+@import url(../blocks/cards/__carousel-btns/cards__carousel-btns.css);
+@import url(../blocks/cards/__card/cards__card.css);
+@import url(../blocks/cards/__card/_size/cards__card_size_big.css);
+@import url(../blocks/cards/__card/_size/cards__card_size_long.css);
+@import url(../blocks/cards/__number/cards__number.css);
+@import url(../blocks/cards/__text/card__text.css);
+@import url(../blocks/cards/__text/_size/cards__text_size_long.css);
+
+@import url(../blocks/switch/switch.css);
+@import url(../blocks/switch/__ellipse/switch__ellipse.css);
+@import url(../blocks/switch/__ellipse/_active/switch__ellipse_active.css);
+
+@import url(../blocks/participants/participants.css);
+@import url(../blocks/participant-card/participant-card.css);
+@import url(../blocks/participant-card/__image/participant-card__image.css);
+@import url(../blocks/participant-card/__name/participant-card__name.css);
+@import url(../blocks/participant-card/__role/participant-card__role.css);
+@import url(../blocks/participant-card/__button/participant-card__button.css);
+@import url(../blocks/participants/__container/participants__container.css);
+@import url(../blocks/participants/__title/participants__title.css);
+@import url(../blocks/carousel-btn/carousel-btn.css);
+@import url(../blocks/participants-carousel/participants-carousel.css);
+@import url(../blocks/participants-carousel/__btns/participants-carousel__btns.css);
+@import url(../blocks/participants-carousel/__position/participants-carousel__position.css);
+@import url(../blocks/participants-carousel/__position/_total/participants-carousel__position_total.css);
+@import url(../blocks/participants-carousel/__counter/participants-carousel__counter.css);
+@import url(../blocks/participants-carousel/__track-1/participants-carousel__track-1.css);
+@import url(../blocks/participants-carousel/__track-2/participants-carousel__track-2.css);
+@import url(../blocks/participants-carousel/__track/participants-carousel__track.css);
+
+@import url(../blocks/footer/footer.css);
+@import url(../blocks/footer/__container/footer__container.css);
+@import url(../blocks/footer/__copyright/footer__copyright.css);

@@ -1,0 +1,16 @@
+.card__number {
+  min-width: 36px;
+  max-width: 36px;
+  min-height: 36px;
+  max-height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  font-family: "GolosText", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 120%;
+  border-radius: 50%;
+  z-index: 2;
+}

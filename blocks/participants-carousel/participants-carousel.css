@@ -1,0 +1,15 @@
+.participants-carousel {
+  position: relative;
+  margin: 50px auto 0;
+  width: 100%;
+  max-width: 1222px;
+  height: 462px;
+  overflow: hidden;
+}
+
+@media (max-width: 1240px) {
+  .participants-carousel {
+    max-width: 335px;
+    height: 388px;
+  }
+}

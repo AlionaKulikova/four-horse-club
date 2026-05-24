@@ -1,0 +1,10 @@
+.button_color_light {
+  background: transparent;
+  color: #1f1f1f;
+  outline: 2px solid #1f1f1f;
+}
+
+.button_color_light:hover {
+  background: #1f1f1f;
+  color: #ffffff;
+}

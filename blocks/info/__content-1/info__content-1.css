@@ -1,0 +1,17 @@
+.info__content-1 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 1172px) {
+  .info__content-1 {
+    margin: 0;
+    padding: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 24px;
+  }
+}

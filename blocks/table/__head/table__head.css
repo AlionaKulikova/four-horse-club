@@ -1,0 +1,22 @@
+.table__head {
+  padding: 16px 0;
+  font-family: "GolosText", sans-serif;
+  font-size: 20px;
+  line-height: 120%;
+  font-weight: 400;
+  text-align: start;
+  color: #313131;
+  border-bottom: 2px solid #d0d0d0;
+  border-right: 2px solid #d0d0d0;
+  opacity: 0.7;
+}
+
+@media (max-width: 1172px) {
+  .table__head {
+    padding: 0;
+    border: none;
+    display: block;
+    text-align: left;
+    border: none;
+  }
+}

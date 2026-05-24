@@ -1,0 +1,14 @@
+.header {
+  position: relative;
+  padding-top: 26px;
+  height: 700px;
+  box-sizing: border-box;
+  background-color: #e9ded4;
+}
+
+@media screen and (max-width: 375px) {
+  .header {
+    padding-top: 18px;
+    height: 812px;
+  }
+}

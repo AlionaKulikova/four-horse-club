@@ -1,0 +1,13 @@
+.participants-carousel__track-2 {
+  position: absolute;
+  left: 1242px;
+  background: #ffffff;
+  z-index: 0;
+}
+
+@media (max-width: 1240px) {
+  .participants-carousel__track-2 {
+    left: 1065px;
+    height: 388px;
+  }
+}

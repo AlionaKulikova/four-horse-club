@@ -1,0 +1,16 @@
+.container {
+  position: relative;
+  margin: auto;
+  padding: 0 20px;
+  width: 100%;
+  max-width: 1222px;
+  height: 100%;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+@media (max-width: 580px) {
+  .container {
+    margin: 0;
+  }
+}

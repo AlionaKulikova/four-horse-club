@@ -1,0 +1,17 @@
+.card__text {
+  position: relative;
+  width: 302px;
+  font-family: "GolosText", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 120%;
+  color: #313131;
+  z-index: 2;
+}
+
+@media (max-width: 960px) {
+  .card__text {
+    font-size: 18px;
+    width: 238px;
+  }
+}

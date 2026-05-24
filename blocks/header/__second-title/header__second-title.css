@@ -1,0 +1,18 @@
+.header__second-title {
+  margin: 0;
+  padding: 0;
+  font-family: "Merriweather";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 110%;
+  text-align: center;
+  color: #313131;
+}
+
+@media (max-width: 580px) {
+  .header__second-title {
+    font-weight: 400;
+    font-size: 36px;
+  }
+}

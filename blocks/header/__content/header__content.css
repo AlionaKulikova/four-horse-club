@@ -1,0 +1,19 @@
+.header__content {
+  padding: 62px 0;
+  width: 100%;
+  max-width: 542px;
+  height: 100%;
+  max-height: 444px;
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: repeat(3, min-content);
+  gap: 0px;
+}
+
+@media (max-width: 580px) {
+  .header__content {
+    padding: 40px 0;
+    max-width: 335px;
+    max-height: 393px;
+  }
+}

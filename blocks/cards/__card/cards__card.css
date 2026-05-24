@@ -1,0 +1,61 @@
+.cards__card {
+  position: relative;
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  background-image: url("../../../images/paper-stage.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 0;
+}
+
+.cards__card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("../../../images/paper-background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  pointer-events: none;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+@media (max-width: 960px) {
+  .cards__card {
+    margin-right: 20px;
+    padding: 0;
+    width: 291px;
+  }
+  .cards__card:nth-child(1) {
+    padding: 62px 24px 14px 20px;
+  }
+  .cards__card:nth-child(2) {
+    padding: 14px 24px 34px 20px;
+  }
+  .cards__card:nth-child(3) {
+    padding: 62px 20px 106px;
+    width: 295px;
+  }
+  .cards__card:nth-child(4) {
+    padding: 62px 20px 14px;
+    width: 295px;
+  }
+  .cards__card:nth-child(5) {
+    padding: 14px 20px 100px;
+    width: 295px;
+  }
+  .cards__card:nth-child(6) {
+    padding: 62px 20px 128px;
+    width: 295px;
+    height: 300px;
+  }
+  .cards__card:nth-child(7) {
+    padding: 62px 44px 62px 20px;
+    width: 271px;
+    max-height: 300px;
+  }
+}

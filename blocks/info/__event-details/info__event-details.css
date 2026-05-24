@@ -1,0 +1,12 @@
+.info__event-details {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+@media (max-width: 1172px) {
+  .info__event-details {
+    align-items: center;
+    gap: 24px;
+  }
+}

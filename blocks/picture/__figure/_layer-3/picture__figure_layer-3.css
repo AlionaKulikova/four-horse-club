@@ -1,0 +1,9 @@
+.picture__figure_layer-3 {
+  margin: 0;
+  width: auto;
+  mix-blend-mode: color-burn;
+  display: flex;
+  justify-content: center;
+  background-image: url(../../../../images/layer.png);
+  background-repeat: repeat;
+}

@@ -1,0 +1,20 @@
+.info__text-1_novisible {
+  display: none;
+  margin: 0;
+  max-width: 764px;
+  font-family: "Merriweather", sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 135%;
+  text-transform: uppercase;
+  color: #313131;
+}
+
+@media (max-width: 1172px) {
+  .info__text-1_novisible {
+    display: block;
+    max-width: 335px;
+    text-align: left;
+    font-size: 28px;
+  }
+}

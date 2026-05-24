@@ -1,0 +1,20 @@
+.info__content-2 {
+  width: 100%;
+  max-width: 1270px;
+  height: 539px;
+  display: flex;
+  justify-content: space-between;
+  gap: 92px;
+}
+
+@media (max-width: 1172px) {
+  .info__content-2 {
+    margin-top: 10px;
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+  }
+}

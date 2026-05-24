@@ -1,0 +1,24 @@
+.stages__note {
+  position: absolute;
+  top: 72px;
+  left: 301px;
+  width: 280px;
+  height: 48px;
+  font-family: "GolosText", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 120%;
+  color: #3057a2;
+}
+
+@media (max-width: 960px) {
+  .stages__note {
+    position: relative;
+    top: 0px;
+    left: 0px;
+    margin-bottom: 136px;
+    width: 335px;
+    height: 44px;
+    font-size: 18px;
+  }
+}

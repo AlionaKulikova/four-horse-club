@@ -1,0 +1,14 @@
+.info__image-2 {
+  width: 100%;
+  max-width: 474px;
+  max-height: 527px;
+  transform: scale(1.15);
+}
+
+@media (max-width: 1172px) {
+  .info__image-2 {
+    max-width: 335px;
+    max-height: 402px;
+    transform: none;
+  }
+}

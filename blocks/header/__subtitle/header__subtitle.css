@@ -1,0 +1,16 @@
+.header__subtitle {
+  margin-top: 24px;
+  width: 100%;
+  font-family: "GolosText";
+  font-size: 18px;
+  font-weight: 400;
+  text-align: center;
+  line-height: 130%;
+  color: #313151;
+}
+
+@media screen and (max-width: 375px) {
+  .header__subtitle {
+    text-align: left;
+  }
+}

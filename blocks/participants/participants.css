@@ -1,0 +1,11 @@
+.participants {
+  position: relative;
+  margin-top: 200px;
+  max-width: 100%;
+}
+
+@media (max-width: 1240px) {
+  .participants {
+    margin: 120px 0 0;
+  }
+}

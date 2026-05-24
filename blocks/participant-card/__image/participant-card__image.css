@@ -1,0 +1,11 @@
+.participant-card__image {
+  width: 320px;
+  height: 320px;
+}
+
+@media (max-width: 1240px) {
+  .participant-card__image {
+    width: 244px;
+    height: 244px;
+  }
+}

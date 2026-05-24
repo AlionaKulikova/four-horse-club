@@ -1,0 +1,17 @@
+.cards__card_size_long {
+  padding: 20px;
+  position: relative;
+  grid-row: 3;
+  grid-column: 2/4;
+  display: flex;
+  gap: 16px;
+}
+
+@media (max-width: 960px) {
+  .cards__card_size_long:nth-child(7) {
+    margin-right: 20px;
+    padding: 62px 44px 62px 20px;
+    width: 271px;
+    max-height: 300px;
+  }
+}

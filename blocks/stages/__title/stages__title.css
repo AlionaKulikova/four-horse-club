@@ -1,0 +1,21 @@
+.stages__title {
+  margin: 0;
+  padding: 0;
+  width: 806px;
+  height: 130px;
+  font-family: "Merriweather", sans-serif;
+  font-weight: 400;
+  font-size: 54px;
+  line-height: 120%;
+  text-transform: uppercase;
+  color: #313131;
+}
+
+@media (max-width: 960px) {
+  .stages__title {
+    width: 335px;
+    height: 120px;
+    font-size: 36px;
+    line-height: 110%;
+  }
+}

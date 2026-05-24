@@ -1,0 +1,16 @@
+.cards__text_size_long {
+  position: relative;
+  width: 446px;
+  font-family: "GolosText", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 120%;
+  z-index: 2;
+}
+
+@media (max-width: 960px) {
+  .cards__text_size_long {
+    font-size: 18px;
+    width: 243px;
+  }
+}

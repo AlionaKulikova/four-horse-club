@@ -1,0 +1,12 @@
+.body {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: auto auto 1fr;
+  gap: 0;
+  justify-content: center;
+  align-items: center;
+  font-family: "GolosText", sans-serif;
+  color: #313131;
+  overflow: auto;
+}

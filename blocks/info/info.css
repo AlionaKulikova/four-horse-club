@@ -1,0 +1,14 @@
+.info {
+  margin-top: 140px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+}
+
+@media (max-width: 1172px) {
+  .info {
+    margin-top: 48px;
+    gap: 24px;
+  }
+}

@@ -1,0 +1,15 @@
+.participants-carousel__btns {
+  width: 151px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 1240px) {
+  .participants-carousel__btns {
+    position: absolute;
+    top: 600px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

@@ -1,0 +1,15 @@
+.footer {
+  position: relative;
+  margin-top: 140px;
+  padding: 100px 72px 72px;
+  display: flex;
+  justify-content: center;
+  background-color: #e9ded4;
+}
+
+@media (max-width: 1240px) {
+  .footer {
+    margin-top: 176px;
+    padding: 78px 20px 60px;
+  }
+}
